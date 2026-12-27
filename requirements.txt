@@ -1,0 +1,2 @@
+# Runtime: Python standard library (including Tkinter).
+# On Linux you may need to install your distribution's python3-tk package.
